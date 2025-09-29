@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+redis
+aioredis
+sqlalchemy[asyncio]
+prometheus-client
+psutil
+slowapi
+limits
+pytest
+pytest-asyncio
